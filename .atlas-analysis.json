@@ -1,0 +1,188 @@
+{
+  "projectType": "data-platform",
+  "projectName": "Entity Core",
+  "projectDescription": "A comprehensive data management platform for neuroscience research entities, experiments, and simulations.",
+  "theme": "sequoia",
+  "primaryColor": "#4A6FA5",
+  "lightColor": "#7A9FD5",
+  "darkColor": "#2A3F5F",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/data-model",
+              "concepts/entities-agents-activities",
+              "concepts/relationships"
+            ]
+          },
+          {
+            "group": "API Guide",
+            "pages": [
+              "guides/authentication",
+              "guides/crud-operations",
+              "guides/filtering-pagination",
+              "guides/asset-management",
+              "guides/search-embeddings"
+            ]
+          },
+          {
+            "group": "Data Management",
+            "pages": [
+              "data/brain-regions",
+              "data/cell-morphology",
+              "data/simulations",
+              "data/circuits",
+              "data/experimental-data"
+            ]
+          },
+          {
+            "group": "Administration",
+            "pages": [
+              "admin/database-setup",
+              "admin/migrations",
+              "admin/configuration",
+              "admin/deployment"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/endpoints"
+            ]
+          },
+          {
+            "group": "Brain & Anatomy",
+            "pages": [
+              "api/brain-atlas",
+              "api/brain-region",
+              "api/brain-atlas-region",
+              "api/brain-region-hierarchy"
+            ]
+          },
+          {
+            "group": "Cell Data",
+            "pages": [
+              "api/cell-morphology",
+              "api/cell-morphology-protocol",
+              "api/cell-composition",
+              "api/electrical-cell-recording",
+              "api/electrical-recording-stimulus"
+            ]
+          },
+          {
+            "group": "Models",
+            "pages": [
+              "api/emodel",
+              "api/memodel",
+              "api/ion-channel",
+              "api/ion-channel-model",
+              "api/etype",
+              "api/mtype"
+            ]
+          },
+          {
+            "group": "Circuits & Simulations",
+            "pages": [
+              "api/circuit",
+              "api/circuit-extraction-campaign",
+              "api/simulation",
+              "api/simulation-campaign",
+              "api/single-neuron-simulation",
+              "api/single-neuron-synaptome"
+            ]
+          },
+          {
+            "group": "Experimental Data",
+            "pages": [
+              "api/experimental-bouton-density",
+              "api/experimental-neuron-density",
+              "api/experimental-synapses-per-connection",
+              "api/em-cell-mesh",
+              "api/em-dense-reconstruction-dataset"
+            ]
+          },
+          {
+            "group": "Metadata & Management",
+            "pages": [
+              "api/asset",
+              "api/entity",
+              "api/contribution",
+              "api/derivation",
+              "api/validation"
+            ]
+          },
+          {
+            "group": "Organizations & People",
+            "pages": [
+              "api/organization",
+              "api/person",
+              "api/consortium",
+              "api/role"
+            ]
+          },
+          {
+            "group": "Analysis & Results",
+            "pages": [
+              "api/analysis-notebook-template",
+              "api/analysis-notebook-environment",
+              "api/analysis-notebook-execution",
+              "api/calibration",
+              "api/validation-result"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "RESTful API for neuroscience data management",
+    "Comprehensive data models for brain entities and experiments",
+    "PostgreSQL with pgvector for semantic search",
+    "FastAPI-based with automatic OpenAPI documentation",
+    "Alembic database migrations",
+    "S3-compatible asset storage",
+    "JWT authentication and role-based access control",
+    "Filtering and pagination for large datasets"
+  ],
+  "publicApiSurface": [
+    "GET /health - Health check endpoint",
+    "GET /version - Version information",
+    "POST /asset - Create asset",
+    "GET /asset/{id} - Get asset by ID",
+    "GET /brain-atlas - List brain atlases",
+    "GET /brain-region - List brain regions",
+    "GET /cell-morphology - List cell morphologies",
+    "GET /circuit - List circuits",
+    "GET /simulation - List simulations",
+    "GET /emodel - List electrical models",
+    "GET /memodel - List morpho-electrical models",
+    "GET /experimental-bouton-density - List bouton density data",
+    "GET /experimental-neuron-density - List neuron density data",
+    "GET /ion-channel - List ion channels",
+    "GET /organization - List organizations",
+    "GET /person - List people",
+    "GET /publication - List publications",
+    "POST /entity - Create entity",
+    "GET /entity/{id} - Get entity by ID",
+    "PATCH /entity/{id} - Update entity"
+  ]
+}
